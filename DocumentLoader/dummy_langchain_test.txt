@@ -1,0 +1,10 @@
+This is a dummy text file created to help you test your LangChain applications.
+LangChain is a powerful framework for building applications with Large Language Models (LLMs).
+Modern LangChain uses LCEL (LangChain Expression Language) to pipe components together.
+
+Here are a few example facts for a RAG (Retrieval-Augmented Generation) system:
+1. The project code name for the new internal AI tool is 'Project Emerald'.
+2. The deployment server is located in the primary Dublin data center.
+3. The support team can be contacted via email at support@ai-internal-project.test.
+
+You can use this file to practice loading documents using LangChain's TextLoader.
